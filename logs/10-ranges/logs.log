@@ -1,0 +1,568 @@
+2025-10-29T22:55:16.723Z [INFO] [queue] Start
+2025-10-29T22:55:18.949Z [INFO] [client-ABC] Rate limit: rate_limit=29
+2025-10-29T22:55:18.950Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:18.950Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A500..1000000%20stars%3A%3E%3D1000
+2025-10-29T22:55:20.232Z [INFO] [client-ABC] Rate limit: rate_limit=28
+2025-10-29T22:55:20.233Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:20.233Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A500..1000000%20stars%3A%3E%3D1000
+range 500..1000000 => 47130 results, KO
+2025-10-29T22:55:21.615Z [INFO] [client-DEF] Rate limit: rate_limit=29
+2025-10-29T22:55:21.616Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:21.617Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A500..500250%20stars%3A%3E%3D1000
+range 500..500250 => 46112 results, KO
+2025-10-29T22:55:21.625Z [INFO] [client-ABC] Rate limit: rate_limit=27
+2025-10-29T22:55:21.626Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:21.626Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A500251..1000000%20stars%3A%3E%3D1000
+range 500251..1000000 => 1018 results, KO
+2025-10-29T22:55:23.060Z [INFO] [client-GHI] Rate limit: rate_limit=29
+2025-10-29T22:55:23.061Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:23.061Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A500..250375%20stars%3A%3E%3D1000
+range 500..250375 => 44294 results, KO
+2025-10-29T22:55:23.108Z [INFO] [client-ABC] Rate limit: rate_limit=26
+2025-10-29T22:55:23.109Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:23.109Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A750126..1000000%20stars%3A%3E%3D1000
+range 750126..1000000 => 366 results, OK
+2025-10-29T22:55:23.415Z [INFO] [client-DEF] Rate limit: rate_limit=28
+2025-10-29T22:55:23.415Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:23.416Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A250376..500250%20stars%3A%3E%3D1000
+range 250376..500250 => 1818 results, KO
+2025-10-29T22:55:24.425Z [INFO] [client-GHI] Rate limit: rate_limit=28
+2025-10-29T22:55:24.426Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:24.427Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A125438..250375%20stars%3A%3E%3D1000
+range 125438..250375 => 2906 results, KO
+2025-10-29T22:55:24.471Z [INFO] [client-ABC] Rate limit: rate_limit=25
+2025-10-29T22:55:24.471Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:24.472Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A500..125437%20stars%3A%3E%3D1000
+range 500..125437 => 41388 results, KO
+2025-10-29T22:55:25.742Z [INFO] [client-GHI] Rate limit: rate_limit=27
+2025-10-29T22:55:25.742Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:25.743Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A187907..250375%20stars%3A%3E%3D1000
+range 187907..250375 => 1014 results, KO
+2025-10-29T22:55:25.829Z [INFO] [client-ABC] Rate limit: rate_limit=24
+2025-10-29T22:55:25.830Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:25.830Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A62969..125437%20stars%3A%3E%3D1000
+range 62969..125437 => 4096 results, KO
+2025-10-29T22:55:25.901Z [INFO] [client-DEF] Rate limit: rate_limit=27
+2025-10-29T22:55:25.902Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:25.902Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A375314..500250%20stars%3A%3E%3D1000
+range 375314..500250 => 624 results, OK
+2025-10-29T22:55:27.270Z [INFO] [client-GHI] Rate limit: rate_limit=26
+2025-10-29T22:55:27.271Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:27.271Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A219142..250375%20stars%3A%3E%3D1000
+range 219142..250375 => 457 results, OK
+2025-10-29T22:55:27.315Z [INFO] [client-ABC] Rate limit: rate_limit=23
+2025-10-29T22:55:27.315Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:27.316Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A94204..125437%20stars%3A%3E%3D1000
+range 94204..125437 => 1542 results, KO
+2025-10-29T22:55:27.422Z [INFO] [client-DEF] Rate limit: rate_limit=26
+2025-10-29T22:55:27.423Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:27.423Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A62969..94203%20stars%3A%3E%3D1000
+range 62969..94203 => 2554 results, KO
+2025-10-29T22:55:28.567Z [INFO] [client-GHI] Rate limit: rate_limit=25
+2025-10-29T22:55:28.568Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:28.568Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A187907..219141%20stars%3A%3E%3D1000
+range 187907..219141 => 557 results, OK
+2025-10-29T22:55:28.623Z [INFO] [client-ABC] Rate limit: rate_limit=22
+2025-10-29T22:55:28.624Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:28.624Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A109821..125437%20stars%3A%3E%3D1000
+range 109821..125437 => 699 results, OK
+2025-10-29T22:55:29.059Z [INFO] [client-DEF] Rate limit: rate_limit=25
+2025-10-29T22:55:29.060Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:29.060Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A78587..94203%20stars%3A%3E%3D1000
+range 78587..94203 => 1112 results, KO
+2025-10-29T22:55:29.783Z [INFO] [client-GHI] Rate limit: rate_limit=24
+2025-10-29T22:55:29.783Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:29.783Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A62969..78586%20stars%3A%3E%3D1000
+range 62969..78586 => 1442 results, KO
+2025-10-29T22:55:29.891Z [INFO] [client-ABC] Rate limit: rate_limit=21
+2025-10-29T22:55:29.891Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:29.891Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A94204..109820%20stars%3A%3E%3D1000
+range 94204..109820 => 843 results, OK
+2025-10-29T22:55:30.522Z [INFO] [client-DEF] Rate limit: rate_limit=24
+2025-10-29T22:55:30.523Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:30.523Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A86396..94203%20stars%3A%3E%3D1000
+range 86396..94203 => 529 results, OK
+2025-10-29T22:55:31.123Z [INFO] [client-GHI] Rate limit: rate_limit=23
+2025-10-29T22:55:31.124Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:31.124Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A70778..78586%20stars%3A%3E%3D1000
+range 70778..78586 => 645 results, OK
+2025-10-29T22:55:31.183Z [INFO] [client-ABC] Rate limit: rate_limit=20
+2025-10-29T22:55:31.183Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:31.184Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A62969..70777%20stars%3A%3E%3D1000
+range 62969..70777 => 797 results, OK
+2025-10-29T22:55:31.830Z [INFO] [client-DEF] Rate limit: rate_limit=23
+2025-10-29T22:55:31.831Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:31.831Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A78587..86395%20stars%3A%3E%3D1000
+range 78587..86395 => 583 results, OK
+2025-10-29T22:55:32.260Z [INFO] [client-GHI] Rate limit: rate_limit=22
+2025-10-29T22:55:32.260Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:32.261Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A500..62968%20stars%3A%3E%3D1000
+range 500..62968 => 37292 results, KO
+2025-10-29T22:55:32.797Z [INFO] [client-ABC] Rate limit: rate_limit=19
+2025-10-29T22:55:32.797Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:32.798Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A125438..187906%20stars%3A%3E%3D1000
+range 125438..187906 => 1892 results, KO
+2025-10-29T22:55:33.155Z [INFO] [client-DEF] Rate limit: rate_limit=22
+2025-10-29T22:55:33.155Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:33.155Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A250376..375313%20stars%3A%3E%3D1000
+range 250376..375313 => 1194 results, KO
+2025-10-29T22:55:33.779Z [INFO] [client-GHI] Rate limit: rate_limit=21
+2025-10-29T22:55:33.779Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:33.779Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A31735..62968%20stars%3A%3E%3D1000
+range 31735..62968 => 4852 results, KO
+2025-10-29T22:55:34.010Z [INFO] [client-ABC] Rate limit: rate_limit=18
+2025-10-29T22:55:34.011Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:34.011Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A156673..187906%20stars%3A%3E%3D1000
+range 156673..187906 => 822 results, OK
+2025-10-29T22:55:34.522Z [INFO] [client-DEF] Rate limit: rate_limit=21
+2025-10-29T22:55:34.522Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:34.523Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A312845..375313%20stars%3A%3E%3D1000
+range 312845..375313 => 479 results, OK
+2025-10-29T22:55:35.074Z [INFO] [client-GHI] Rate limit: rate_limit=20
+2025-10-29T22:55:35.074Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:35.075Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A47352..62968%20stars%3A%3E%3D1000
+range 47352..62968 => 1896 results, KO
+2025-10-29T22:55:35.279Z [INFO] [client-ABC] Rate limit: rate_limit=17
+2025-10-29T22:55:35.280Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:35.280Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A31735..47351%20stars%3A%3E%3D1000
+range 31735..47351 => 2956 results, KO
+2025-10-29T22:55:36.189Z [INFO] [client-GHI] Rate limit: rate_limit=19
+2025-10-29T22:55:36.189Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:36.190Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A55161..62968%20stars%3A%3E%3D1000
+range 55161..62968 => 845 results, OK
+2025-10-29T22:55:36.309Z [INFO] [client-DEF] Rate limit: rate_limit=20
+2025-10-29T22:55:36.309Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:36.310Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A250376..312844%20stars%3A%3E%3D1000
+range 250376..312844 => 715 results, OK
+2025-10-29T22:55:36.503Z [INFO] [client-ABC] Rate limit: rate_limit=16
+2025-10-29T22:55:36.504Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:36.504Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A39544..47351%20stars%3A%3E%3D1000
+range 39544..47351 => 1288 results, KO
+2025-10-29T22:55:37.329Z [INFO] [client-GHI] Rate limit: rate_limit=18
+2025-10-29T22:55:37.329Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:37.329Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A31735..39543%20stars%3A%3E%3D1000
+range 31735..39543 => 1668 results, KO
+2025-10-29T22:55:37.803Z [INFO] [client-ABC] Rate limit: rate_limit=15
+2025-10-29T22:55:37.803Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:37.803Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A43448..47351%20stars%3A%3E%3D1000
+range 43448..47351 => 579 results, OK
+2025-10-29T22:55:37.810Z [INFO] [client-DEF] Rate limit: rate_limit=19
+2025-10-29T22:55:37.810Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:37.810Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A47352..55160%20stars%3A%3E%3D1000
+range 47352..55160 => 1051 results, KO
+2025-10-29T22:55:38.812Z [INFO] [client-GHI] Rate limit: rate_limit=17
+2025-10-29T22:55:38.813Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:38.813Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A35640..39543%20stars%3A%3E%3D1000
+range 35640..39543 => 783 results, OK
+2025-10-29T22:55:39.078Z [INFO] [client-DEF] Rate limit: rate_limit=18
+2025-10-29T22:55:39.078Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:39.078Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A51257..55160%20stars%3A%3E%3D1000
+range 51257..55160 => 499 results, OK
+2025-10-29T22:55:39.194Z [INFO] [client-ABC] Rate limit: rate_limit=14
+2025-10-29T22:55:39.195Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:39.195Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A31735..35639%20stars%3A%3E%3D1000
+range 31735..35639 => 885 results, OK
+2025-10-29T22:55:40.352Z [INFO] [client-GHI] Rate limit: rate_limit=16
+2025-10-29T22:55:40.353Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:40.353Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A47352..51256%20stars%3A%3E%3D1000
+range 47352..51256 => 552 results, OK
+2025-10-29T22:55:40.358Z [INFO] [client-DEF] Rate limit: rate_limit=17
+2025-10-29T22:55:40.359Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:40.359Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A39544..43447%20stars%3A%3E%3D1000
+range 39544..43447 => 709 results, OK
+2025-10-29T22:55:40.634Z [INFO] [client-ABC] Rate limit: rate_limit=13
+2025-10-29T22:55:40.634Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:40.634Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A125438..156672%20stars%3A%3E%3D1000
+range 125438..156672 => 1070 results, KO
+2025-10-29T22:55:41.475Z [INFO] [client-GHI] Rate limit: rate_limit=15
+2025-10-29T22:55:41.475Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:41.476Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A500..31734%20stars%3A%3E%3D1000
+range 500..31734 => 32440 results, KO
+2025-10-29T22:55:41.890Z [INFO] [client-DEF] Rate limit: rate_limit=16
+2025-10-29T22:55:41.891Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:41.891Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A500251..750125%20stars%3A%3E%3D1000
+range 500251..750125 => 652 results, OK
+2025-10-29T22:55:42.118Z [INFO] [client-ABC] Rate limit: rate_limit=12
+2025-10-29T22:55:42.118Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:42.118Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A141056..156672%20stars%3A%3E%3D1000
+range 141056..156672 => 488 results, OK
+2025-10-29T22:55:42.817Z [INFO] [client-GHI] Rate limit: rate_limit=14
+2025-10-29T22:55:42.817Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:42.818Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A16118..31734%20stars%3A%3E%3D1000
+range 16118..31734 => 5576 results, KO
+2025-10-29T22:55:43.264Z [INFO] [client-DEF] Rate limit: rate_limit=15
+2025-10-29T22:55:43.264Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:43.265Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A500..16117%20stars%3A%3E%3D1000
+range 500..16117 => 26864 results, KO
+2025-10-29T22:55:43.511Z [INFO] [client-ABC] Rate limit: rate_limit=11
+2025-10-29T22:55:43.511Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:43.512Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A125438..141055%20stars%3A%3E%3D1000
+range 125438..141055 => 582 results, OK
+2025-10-29T22:55:44.430Z [INFO] [client-GHI] Rate limit: rate_limit=13
+2025-10-29T22:55:44.430Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:44.431Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A23927..31734%20stars%3A%3E%3D1000
+range 23927..31734 => 2271 results, KO
+2025-10-29T22:55:44.739Z [INFO] [client-DEF] Rate limit: rate_limit=14
+2025-10-29T22:55:44.739Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:44.740Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A8309..16117%20stars%3A%3E%3D1000
+range 8309..16117 => 5772 results, KO
+2025-10-29T22:55:44.769Z [INFO] [client-ABC] Rate limit: rate_limit=10
+2025-10-29T22:55:44.769Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:44.769Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A500..8308%20stars%3A%3E%3D1000
+range 500..8308 => 21092 results, KO
+2025-10-29T22:55:45.633Z [INFO] [client-GHI] Rate limit: rate_limit=12
+2025-10-29T22:55:45.633Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:45.634Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A27831..31734%20stars%3A%3E%3D1000
+range 27831..31734 => 1059 results, KO
+2025-10-29T22:55:45.947Z [INFO] [client-DEF] Rate limit: rate_limit=13
+2025-10-29T22:55:45.947Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:45.948Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A12214..16117%20stars%3A%3E%3D1000
+range 12214..16117 => 2431 results, KO
+2025-10-29T22:55:46.073Z [INFO] [client-ABC] Rate limit: rate_limit=9
+2025-10-29T22:55:46.073Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:46.073Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A4405..8308%20stars%3A%3E%3D1000
+range 4405..8308 => 5435 results, KO
+2025-10-29T22:55:47.098Z [INFO] [client-GHI] Rate limit: rate_limit=11
+2025-10-29T22:55:47.098Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:47.098Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A29783..31734%20stars%3A%3E%3D1000
+range 29783..31734 => 505 results, OK
+2025-10-29T22:55:47.295Z [INFO] [client-DEF] Rate limit: rate_limit=12
+2025-10-29T22:55:47.296Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:47.296Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A14166..16117%20stars%3A%3E%3D1000
+range 14166..16117 => 1173 results, KO
+2025-10-29T22:55:47.637Z [INFO] [client-ABC] Rate limit: rate_limit=8
+2025-10-29T22:55:47.638Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:47.638Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A6357..8308%20stars%3A%3E%3D1000
+range 6357..8308 => 2383 results, KO
+2025-10-29T22:55:48.443Z [INFO] [client-GHI] Rate limit: rate_limit=10
+2025-10-29T22:55:48.443Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:48.443Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A4405..6356%20stars%3A%3E%3D1000
+range 4405..6356 => 3052 results, KO
+2025-10-29T22:55:48.527Z [INFO] [client-DEF] Rate limit: rate_limit=11
+2025-10-29T22:55:48.527Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:48.528Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A15142..16117%20stars%3A%3E%3D1000
+range 15142..16117 => 596 results, OK
+2025-10-29T22:55:49.064Z [INFO] [client-ABC] Rate limit: rate_limit=7
+2025-10-29T22:55:49.065Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:49.065Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A7333..8308%20stars%3A%3E%3D1000
+range 7333..8308 => 1146 results, KO
+2025-10-29T22:55:49.730Z [INFO] [client-GHI] Rate limit: rate_limit=9
+2025-10-29T22:55:49.730Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:49.730Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A5381..6356%20stars%3A%3E%3D1000
+range 5381..6356 => 1420 results, KO
+2025-10-29T22:55:49.924Z [INFO] [client-DEF] Rate limit: rate_limit=10
+2025-10-29T22:55:49.924Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:49.924Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A4405..5380%20stars%3A%3E%3D1000
+range 4405..5380 => 1632 results, KO
+2025-10-29T22:55:50.291Z [INFO] [client-ABC] Rate limit: rate_limit=6
+2025-10-29T22:55:50.291Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:50.291Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A7821..8308%20stars%3A%3E%3D1000
+range 7821..8308 => 549 results, OK
+2025-10-29T22:55:51.098Z [INFO] [client-DEF] Rate limit: rate_limit=9
+2025-10-29T22:55:51.098Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:51.098Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A4893..5380%20stars%3A%3E%3D1000
+range 4893..5380 => 781 results, OK
+2025-10-29T22:55:51.117Z [INFO] [client-GHI] Rate limit: rate_limit=8
+2025-10-29T22:55:51.117Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:51.117Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A5869..6356%20stars%3A%3E%3D1000
+range 5869..6356 => 684 results, OK
+2025-10-29T22:55:51.759Z [INFO] [client-ABC] Pause: reset_at=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:51.759Z [INFO] [client-ABC] Rate limit: rate_limit=5
+2025-10-29T22:55:51.760Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:56:18.000Z
+2025-10-29T22:55:51.760Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A4405..4892%20stars%3A%3E%3D1000
+range 4405..4892 => 851 results, OK
+2025-10-29T22:55:52.264Z [INFO] [client-DEF] Rate limit: rate_limit=8
+2025-10-29T22:55:52.264Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:52.265Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A5381..5868%20stars%3A%3E%3D1000
+range 5381..5868 => 736 results, OK
+2025-10-29T22:55:52.594Z [INFO] [client-GHI] Rate limit: rate_limit=7
+2025-10-29T22:55:52.595Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:52.595Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A7333..7820%20stars%3A%3E%3D1000
+range 7333..7820 => 597 results, OK
+2025-10-29T22:55:53.520Z [INFO] [client-DEF] Rate limit: rate_limit=7
+2025-10-29T22:55:53.520Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:53.520Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A6357..7332%20stars%3A%3E%3D1000
+range 6357..7332 => 1237 results, KO
+2025-10-29T22:55:53.981Z [INFO] [client-GHI] Rate limit: rate_limit=6
+2025-10-29T22:55:53.981Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:53.982Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A14166..15141%20stars%3A%3E%3D1000
+range 14166..15141 => 577 results, OK
+2025-10-29T22:55:54.880Z [INFO] [client-DEF] Rate limit: rate_limit=6
+2025-10-29T22:55:54.880Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:54.880Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A6845..7332%20stars%3A%3E%3D1000
+range 6845..7332 => 628 results, OK
+2025-10-29T22:55:55.410Z [INFO] [client-GHI] Pause: reset_at=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:55.411Z [INFO] [client-GHI] Rate limit: rate_limit=5
+2025-10-29T22:55:55.411Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:56:22.000Z
+2025-10-29T22:55:55.411Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A6357..6844%20stars%3A%3E%3D1000
+range 6357..6844 => 609 results, OK
+2025-10-29T22:55:56.313Z [INFO] [client-DEF] Pause: reset_at=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:56.313Z [INFO] [client-DEF] Rate limit: rate_limit=5
+2025-10-29T22:55:56.313Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:56:21.000Z
+2025-10-29T22:55:56.313Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A12214..14165%20stars%3A%3E%3D1000
+range 12214..14165 => 1258 results, KO
+2025-10-29T22:56:20.007Z [INFO] [client-ABC] Resume
+2025-10-29T22:56:21.707Z [INFO] [client-ABC] Rate limit: rate_limit=29
+2025-10-29T22:56:21.707Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:21.708Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A13190..14165%20stars%3A%3E%3D1000
+range 13190..14165 => 649 results, OK
+2025-10-29T22:56:22.937Z [INFO] [client-ABC] Rate limit: rate_limit=28
+2025-10-29T22:56:22.938Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:22.939Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A12214..13189%20stars%3A%3E%3D1000
+range 12214..13189 => 609 results, OK
+2025-10-29T22:56:23.002Z [INFO] [client-DEF] Resume
+2025-10-29T22:56:24.000Z [INFO] [client-GHI] Resume
+2025-10-29T22:56:24.198Z [INFO] [client-ABC] Rate limit: rate_limit=27
+2025-10-29T22:56:24.198Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:24.198Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A27831..29782%20stars%3A%3E%3D1000
+range 27831..29782 => 554 results, OK
+2025-10-29T22:56:24.801Z [INFO] [client-DEF] Rate limit: rate_limit=29
+2025-10-29T22:56:24.802Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:24.802Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A500..4404%20stars%3A%3E%3D1000
+range 500..4404 => 15657 results, KO
+2025-10-29T22:56:25.357Z [INFO] [client-GHI] Rate limit: rate_limit=29
+2025-10-29T22:56:25.358Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:25.358Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A23927..27830%20stars%3A%3E%3D1000
+range 23927..27830 => 1212 results, KO
+2025-10-29T22:56:25.463Z [INFO] [client-ABC] Rate limit: rate_limit=26
+2025-10-29T22:56:25.464Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:25.464Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A8309..12213%20stars%3A%3E%3D1000
+range 8309..12213 => 3341 results, KO
+2025-10-29T22:56:26.255Z [INFO] [client-DEF] Rate limit: rate_limit=28
+2025-10-29T22:56:26.255Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:26.256Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A2453..4404%20stars%3A%3E%3D1000
+range 2453..4404 => 4902 results, KO
+2025-10-29T22:56:26.750Z [INFO] [client-ABC] Rate limit: rate_limit=25
+2025-10-29T22:56:26.751Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:26.751Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A10262..12213%20stars%3A%3E%3D1000
+range 10262..12213 => 1521 results, KO
+2025-10-29T22:56:26.874Z [INFO] [client-GHI] Rate limit: rate_limit=28
+2025-10-29T22:56:26.875Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:26.875Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A25879..27830%20stars%3A%3E%3D1000
+range 25879..27830 => 599 results, OK
+2025-10-29T22:56:27.778Z [INFO] [client-DEF] Rate limit: rate_limit=27
+2025-10-29T22:56:27.778Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:27.778Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A3429..4404%20stars%3A%3E%3D1000
+range 3429..4404 => 2234 results, KO
+2025-10-29T22:56:27.891Z [INFO] [client-ABC] Rate limit: rate_limit=24
+2025-10-29T22:56:27.891Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:27.892Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A11238..12213%20stars%3A%3E%3D1000
+range 11238..12213 => 724 results, OK
+2025-10-29T22:56:28.363Z [INFO] [client-GHI] Rate limit: rate_limit=27
+2025-10-29T22:56:28.364Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:28.364Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A10262..11237%20stars%3A%3E%3D1000
+range 10262..11237 => 797 results, OK
+2025-10-29T22:56:28.921Z [INFO] [client-DEF] Rate limit: rate_limit=26
+2025-10-29T22:56:28.922Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:28.922Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A3917..4404%20stars%3A%3E%3D1000
+range 3917..4404 => 1040 results, KO
+2025-10-29T22:56:29.108Z [INFO] [client-ABC] Rate limit: rate_limit=23
+2025-10-29T22:56:29.109Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:29.109Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A3429..3916%20stars%3A%3E%3D1000
+range 3429..3916 => 1194 results, KO
+2025-10-29T22:56:29.700Z [INFO] [client-GHI] Rate limit: rate_limit=26
+2025-10-29T22:56:29.701Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:29.701Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A2453..3428%20stars%3A%3E%3D1000
+range 2453..3428 => 2668 results, KO
+2025-10-29T22:56:30.193Z [INFO] [client-DEF] Rate limit: rate_limit=25
+2025-10-29T22:56:30.194Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:30.194Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A4161..4404%20stars%3A%3E%3D1000
+range 4161..4404 => 504 results, OK
+2025-10-29T22:56:30.489Z [INFO] [client-ABC] Rate limit: rate_limit=22
+2025-10-29T22:56:30.490Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:30.490Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A3673..3916%20stars%3A%3E%3D1000
+range 3673..3916 => 586 results, OK
+2025-10-29T22:56:31.250Z [INFO] [client-GHI] Rate limit: rate_limit=25
+2025-10-29T22:56:31.250Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:31.250Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A2941..3428%20stars%3A%3E%3D1000
+range 2941..3428 => 1231 results, KO
+2025-10-29T22:56:31.280Z [INFO] [client-DEF] Rate limit: rate_limit=24
+2025-10-29T22:56:31.280Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:31.280Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A2453..2940%20stars%3A%3E%3D1000
+range 2453..2940 => 1437 results, KO
+2025-10-29T22:56:31.610Z [INFO] [client-ABC] Rate limit: rate_limit=21
+2025-10-29T22:56:31.610Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:31.611Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A3429..3672%20stars%3A%3E%3D1000
+range 3429..3672 => 608 results, OK
+2025-10-29T22:56:32.415Z [INFO] [client-DEF] Rate limit: rate_limit=23
+2025-10-29T22:56:32.415Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:32.416Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A2697..2940%20stars%3A%3E%3D1000
+range 2697..2940 => 684 results, OK
+2025-10-29T22:56:32.462Z [INFO] [client-GHI] Rate limit: rate_limit=24
+2025-10-29T22:56:32.463Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:32.463Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A3185..3428%20stars%3A%3E%3D1000
+range 3185..3428 => 575 results, OK
+2025-10-29T22:56:32.966Z [INFO] [client-ABC] Rate limit: rate_limit=20
+2025-10-29T22:56:32.967Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:32.968Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A2453..2696%20stars%3A%3E%3D1000
+range 2453..2696 => 753 results, OK
+2025-10-29T22:56:33.751Z [INFO] [client-GHI] Rate limit: rate_limit=23
+2025-10-29T22:56:33.751Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:33.752Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A3917..4160%20stars%3A%3E%3D1000
+range 3917..4160 => 536 results, OK
+2025-10-29T22:56:33.850Z [INFO] [client-DEF] Rate limit: rate_limit=22
+2025-10-29T22:56:33.850Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:33.850Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A2941..3184%20stars%3A%3E%3D1000
+range 2941..3184 => 656 results, OK
+2025-10-29T22:56:34.294Z [INFO] [client-ABC] Rate limit: rate_limit=19
+2025-10-29T22:56:34.295Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:34.295Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A8309..10261%20stars%3A%3E%3D1000
+range 8309..10261 => 1820 results, KO
+2025-10-29T22:56:34.861Z [INFO] [client-DEF] Rate limit: rate_limit=21
+2025-10-29T22:56:34.861Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:34.861Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A500..2452%20stars%3A%3E%3D1000
+range 500..2452 => 10755 results, KO
+2025-10-29T22:56:35.255Z [INFO] [client-GHI] Rate limit: rate_limit=22
+2025-10-29T22:56:35.256Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:35.256Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A23927..25878%20stars%3A%3E%3D1000
+range 23927..25878 => 613 results, OK
+2025-10-29T22:56:35.818Z [INFO] [client-DEF] Rate limit: rate_limit=20
+2025-10-29T22:56:35.818Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:35.818Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A1477..2452%20stars%3A%3E%3D1000
+range 1477..2452 => 3809 results, KO
+2025-10-29T22:56:35.859Z [INFO] [client-ABC] Rate limit: rate_limit=18
+2025-10-29T22:56:35.859Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:35.860Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A9286..10261%20stars%3A%3E%3D1000
+range 9286..10261 => 864 results, OK
+2025-10-29T22:56:36.342Z [INFO] [client-GHI] Rate limit: rate_limit=21
+2025-10-29T22:56:36.343Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:36.343Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A500..1476%20stars%3A%3E%3D1000
+range 500..1476 => 6946 results, KO
+2025-10-29T22:56:36.941Z [INFO] [client-DEF] Rate limit: rate_limit=19
+2025-10-29T22:56:36.941Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:36.941Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A1965..2452%20stars%3A%3E%3D1000
+range 1965..2452 => 1698 results, KO
+2025-10-29T22:56:36.946Z [INFO] [client-ABC] Rate limit: rate_limit=17
+2025-10-29T22:56:36.947Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:36.947Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A1477..1964%20stars%3A%3E%3D1000
+range 1477..1964 => 2111 results, KO
+2025-10-29T22:56:37.427Z [INFO] [client-GHI] Rate limit: rate_limit=20
+2025-10-29T22:56:37.427Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:37.427Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A989..1476%20stars%3A%3E%3D1000
+range 989..1476 => 2825 results, KO
+2025-10-29T22:56:38.112Z [INFO] [client-ABC] Rate limit: rate_limit=16
+2025-10-29T22:56:38.113Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:38.113Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A1721..1964%20stars%3A%3E%3D1000
+range 1721..1964 => 970 results, OK
+2025-10-29T22:56:38.130Z [INFO] [client-DEF] Rate limit: rate_limit=18
+2025-10-29T22:56:38.130Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:38.131Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A2209..2452%20stars%3A%3E%3D1000
+range 2209..2452 => 827 results, OK
+2025-10-29T22:56:38.421Z [INFO] [client-GHI] Rate limit: rate_limit=19
+2025-10-29T22:56:38.422Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:38.422Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A1233..1476%20stars%3A%3E%3D1000
+range 1233..1476 => 1305 results, KO
+2025-10-29T22:56:39.303Z [INFO] [client-ABC] Rate limit: rate_limit=15
+2025-10-29T22:56:39.304Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:39.304Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A989..1232%20stars%3A%3E%3D1000
+range 989..1232 => 1520 results, KO
+2025-10-29T22:56:39.383Z [INFO] [client-DEF] Rate limit: rate_limit=17
+2025-10-29T22:56:39.384Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:39.384Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A1477..1720%20stars%3A%3E%3D1000
+range 1477..1720 => 1141 results, KO
+2025-10-29T22:56:39.443Z [INFO] [client-GHI] Rate limit: rate_limit=18
+2025-10-29T22:56:39.444Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:39.444Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A1355..1476%20stars%3A%3E%3D1000
+range 1355..1476 => 621 results, OK
+2025-10-29T22:56:40.427Z [INFO] [client-ABC] Rate limit: rate_limit=14
+2025-10-29T22:56:40.428Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:40.428Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A1111..1232%20stars%3A%3E%3D1000
+range 1111..1232 => 751 results, OK
+2025-10-29T22:56:40.477Z [INFO] [client-GHI] Rate limit: rate_limit=17
+2025-10-29T22:56:40.478Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:40.478Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A1477..1598%20stars%3A%3E%3D1000
+range 1477..1598 => 586 results, OK
+2025-10-29T22:56:40.817Z [INFO] [client-DEF] Rate limit: rate_limit=16
+2025-10-29T22:56:40.818Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:40.818Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A1599..1720%20stars%3A%3E%3D1000
+range 1599..1720 => 555 results, OK
+2025-10-29T22:56:41.600Z [INFO] [client-GHI] Rate limit: rate_limit=16
+2025-10-29T22:56:41.601Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:41.601Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A1233..1354%20stars%3A%3E%3D1000
+range 1233..1354 => 684 results, OK
+2025-10-29T22:56:41.801Z [INFO] [client-ABC] Rate limit: rate_limit=13
+2025-10-29T22:56:41.801Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:41.801Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A989..1110%20stars%3A%3E%3D1000
+range 989..1110 => 769 results, OK
+2025-10-29T22:56:42.005Z [INFO] [client-DEF] Rate limit: rate_limit=15
+2025-10-29T22:56:42.006Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:42.006Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A1965..2208%20stars%3A%3E%3D1000
+range 1965..2208 => 871 results, OK
+2025-10-29T22:56:42.831Z [INFO] [client-GHI] Rate limit: rate_limit=15
+2025-10-29T22:56:42.831Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:42.831Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A500..988%20stars%3A%3E%3D1000
+range 500..988 => 4121 results, KO
+2025-10-29T22:56:43.217Z [INFO] [client-ABC] Rate limit: rate_limit=12
+2025-10-29T22:56:43.218Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:43.218Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A8309..9285%20stars%3A%3E%3D1000
+range 8309..9285 => 956 results, OK
+2025-10-29T22:56:43.315Z [INFO] [client-DEF] Rate limit: rate_limit=14
+2025-10-29T22:56:43.315Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:43.315Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A16118..23926%20stars%3A%3E%3D1000
+range 16118..23926 => 3305 results, KO
+2025-10-29T22:56:43.834Z [INFO] [client-GHI] Rate limit: rate_limit=14
+2025-10-29T22:56:43.834Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:43.834Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A745..988%20stars%3A%3E%3D1000
+range 745..988 => 1771 results, KO
+2025-10-29T22:56:44.166Z [INFO] [client-ABC] Rate limit: rate_limit=11
+2025-10-29T22:56:44.167Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:44.167Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A500..744%20stars%3A%3E%3D1000
+range 500..744 => 2350 results, KO
+2025-10-29T22:56:44.781Z [INFO] [client-GHI] Rate limit: rate_limit=13
+2025-10-29T22:56:44.781Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:44.782Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A867..988%20stars%3A%3E%3D1000
+range 867..988 => 848 results, OK
+2025-10-29T22:56:44.786Z [INFO] [client-DEF] Rate limit: rate_limit=13
+2025-10-29T22:56:44.787Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:44.787Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A20023..23926%20stars%3A%3E%3D1000
+range 20023..23926 => 1489 results, KO
+2025-10-29T22:56:45.392Z [INFO] [client-ABC] Rate limit: rate_limit=10
+2025-10-29T22:56:45.393Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:45.393Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A623..744%20stars%3A%3E%3D1000
+range 623..744 => 1074 results, KO
+2025-10-29T22:56:45.783Z [INFO] [client-GHI] Rate limit: rate_limit=12
+2025-10-29T22:56:45.783Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:45.784Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A500..622%20stars%3A%3E%3D1000
+range 500..622 => 1276 results, KO
+2025-10-29T22:56:45.910Z [INFO] [client-DEF] Rate limit: rate_limit=12
+2025-10-29T22:56:45.911Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:45.911Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A21975..23926%20stars%3A%3E%3D1000
+range 21975..23926 => 718 results, OK
+2025-10-29T22:56:46.425Z [INFO] [client-ABC] Rate limit: rate_limit=9
+2025-10-29T22:56:46.426Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:46.426Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A684..744%20stars%3A%3E%3D1000
+range 684..744 => 524 results, OK
+2025-10-29T22:56:46.852Z [INFO] [client-GHI] Rate limit: rate_limit=11
+2025-10-29T22:56:46.853Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:46.853Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A562..622%20stars%3A%3E%3D1000
+range 562..622 => 605 results, OK
+2025-10-29T22:56:47.179Z [INFO] [client-DEF] Rate limit: rate_limit=11
+2025-10-29T22:56:47.180Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:47.180Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A500..561%20stars%3A%3E%3D1000
+range 500..561 => 671 results, OK
+2025-10-29T22:56:47.415Z [INFO] [client-ABC] Rate limit: rate_limit=8
+2025-10-29T22:56:47.416Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:47.416Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A623..683%20stars%3A%3E%3D1000
+range 623..683 => 550 results, OK
+2025-10-29T22:56:48.196Z [INFO] [client-DEF] Rate limit: rate_limit=10
+2025-10-29T22:56:48.197Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:48.197Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A745..866%20stars%3A%3E%3D1000
+range 745..866 => 923 results, OK
+2025-10-29T22:56:48.199Z [INFO] [client-GHI] Rate limit: rate_limit=10
+2025-10-29T22:56:48.200Z [INFO] [client-GHI] Reset time: reset_time=2025-10-29T22:57:25.000Z
+2025-10-29T22:56:48.200Z [INFO] [client-GHI] Query: url=https://api.github.com/search/repositories?q=size%3A20023..21974%20stars%3A%3E%3D1000
+range 20023..21974 => 771 results, OK
+2025-10-29T22:56:48.694Z [INFO] [client-ABC] Rate limit: rate_limit=7
+2025-10-29T22:56:48.694Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:48.695Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A16118..20022%20stars%3A%3E%3D1000
+range 16118..20022 => 1816 results, KO
+2025-10-29T22:56:50.082Z [INFO] [client-DEF] Rate limit: rate_limit=9
+2025-10-29T22:56:50.083Z [INFO] [client-DEF] Reset time: reset_time=2025-10-29T22:57:24.000Z
+2025-10-29T22:56:50.083Z [INFO] [client-DEF] Query: url=https://api.github.com/search/repositories?q=size%3A16118..18070%20stars%3A%3E%3D1000
+range 16118..18070 => 979 results, OK
+2025-10-29T22:56:50.197Z [INFO] [client-ABC] Rate limit: rate_limit=6
+2025-10-29T22:56:50.198Z [INFO] [client-ABC] Reset time: reset_time=2025-10-29T22:57:21.000Z
+2025-10-29T22:56:50.198Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=size%3A18071..20022%20stars%3A%3E%3D1000
+range 18071..20022 => 837 results, OK
+2025-10-29T22:56:50.198Z [INFO] [queue] Stop
+Total= 47130/47130 repositories considered

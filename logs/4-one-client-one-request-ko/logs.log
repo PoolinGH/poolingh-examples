@@ -1,0 +1,33 @@
+2025-10-28T17:30:13.628Z [INFO] [queue] Start
+2025-10-28T17:30:14.399Z [INFO] [client-ABC] Rate limit: rate_limit=4995
+2025-10-28T17:30:14.401Z [ERROR] [queue] Error: Request failed with status code 403
+2025-10-28T17:30:14.400Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T17:49:25.000Z
+2025-10-28T17:30:14.402Z [INFO] [queue] Retry: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:14.400Z [INFO] [client-ABC] Query: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:14.401Z [ERROR] [client-ABC] Error: Request failed with status code 403
+2025-10-28T17:30:15.933Z [INFO] [client-ABC] Rate limit: rate_limit=4994
+2025-10-28T17:30:15.935Z [ERROR] [queue] Error: Request failed with status code 403
+2025-10-28T17:30:15.934Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T17:49:25.000Z
+2025-10-28T17:30:15.934Z [INFO] [client-ABC] Query: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:15.935Z [ERROR] [client-ABC] Error: Request failed with status code 403
+2025-10-28T17:30:15.936Z [INFO] [queue] Retry: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:16.635Z [INFO] [client-ABC] Rate limit: rate_limit=4993
+2025-10-28T17:30:16.637Z [ERROR] [queue] Error: Request failed with status code 403
+2025-10-28T17:30:16.636Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T17:49:25.000Z
+2025-10-28T17:30:16.636Z [INFO] [client-ABC] Query: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:16.636Z [ERROR] [client-ABC] Error: Request failed with status code 403
+2025-10-28T17:30:16.637Z [INFO] [queue] Retry: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:17.225Z [INFO] [client-ABC] Rate limit: rate_limit=4992
+2025-10-28T17:30:17.226Z [ERROR] [queue] Error: Request failed with status code 403
+2025-10-28T17:30:17.225Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T17:49:25.000Z
+2025-10-28T17:30:17.226Z [INFO] [client-ABC] Query: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:17.226Z [ERROR] [client-ABC] Error: Request failed with status code 403
+2025-10-28T17:30:17.227Z [INFO] [queue] Retry: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:18.040Z [INFO] [client-ABC] Rate limit: rate_limit=4991
+2025-10-28T17:30:18.041Z [ERROR] [queue] Error: Request failed with status code 403
+2025-10-28T17:30:18.040Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T17:49:25.000Z
+2025-10-28T17:30:18.041Z [INFO] [client-ABC] Query: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:18.041Z [ERROR] [queue] Abort: url=http://api.github.com/repos/torvalds/linux/contributors
+2025-10-28T17:30:18.041Z [ERROR] [client-ABC] Error: Request failed with status code 403
+2025-10-28T17:30:18.043Z [ERROR] [queue] Error: error count too big
+2025-10-28T17:30:23.676Z [INFO] [queue] Stop

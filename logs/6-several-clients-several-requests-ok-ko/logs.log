@@ -1,0 +1,98 @@
+2025-10-28T18:57:27.459Z [INFO] [queue] Start
+2025-10-28T18:57:27.843Z [INFO] [client-GHI] Rate limit: rate_limit=4978
+2025-10-28T18:57:27.846Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:27.844Z [INFO] [client-GHI] Reset time: reset_time=2025-10-28T19:33:27.000Z
+2025-10-28T18:57:27.847Z [INFO] [queue] Retry: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:27.845Z [INFO] [client-GHI] Query: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:27.845Z [ERROR] [client-GHI] Error: Request failed with status code 404
+2025-10-28T18:57:27.937Z [INFO] [client-DEF] Rate limit: rate_limit=4980
+2025-10-28T18:57:27.938Z [INFO] [client-DEF] Reset time: reset_time=2025-10-28T19:47:39.000Z
+2025-10-28T18:57:27.938Z [INFO] [client-DEF] Query: url=https://api.github.com/repos/torvalds/linux
+2025-10-28T18:57:27.973Z [INFO] [client-ABC] Rate limit: rate_limit=4979
+2025-10-28T18:57:27.973Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T19:32:26.000Z
+2025-10-28T18:57:27.974Z [INFO] [client-ABC] Query: url=https://api.github.com/repos/torvalds/linux/commits
+2025-10-28T18:57:28.200Z [INFO] [client-GHI] Rate limit: rate_limit=4977
+2025-10-28T18:57:28.202Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.201Z [INFO] [client-GHI] Reset time: reset_time=2025-10-28T19:33:27.000Z
+2025-10-28T18:57:28.201Z [INFO] [client-GHI] Query: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:28.201Z [ERROR] [client-GHI] Error: Request failed with status code 404
+2025-10-28T18:57:28.202Z [INFO] [queue] Retry: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:28.254Z [INFO] [client-DEF] Rate limit: rate_limit=4979
+2025-10-28T18:57:28.256Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.254Z [INFO] [client-DEF] Reset time: reset_time=2025-10-28T19:47:39.000Z
+2025-10-28T18:57:28.256Z [INFO] [queue] Retry: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:28.255Z [INFO] [client-DEF] Query: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:28.255Z [ERROR] [client-DEF] Error: Request failed with status code 404
+2025-10-28T18:57:28.328Z [INFO] [client-ABC] Rate limit: rate_limit=4978
+2025-10-28T18:57:28.329Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.328Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T19:32:26.000Z
+2025-10-28T18:57:28.329Z [INFO] [queue] Retry: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:28.328Z [INFO] [client-ABC] Query: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:28.328Z [ERROR] [client-ABC] Error: Request failed with status code 404
+2025-10-28T18:57:28.515Z [INFO] [client-GHI] Rate limit: rate_limit=4976
+2025-10-28T18:57:28.517Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.516Z [INFO] [client-GHI] Reset time: reset_time=2025-10-28T19:33:27.000Z
+2025-10-28T18:57:28.516Z [INFO] [client-GHI] Query: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:28.516Z [ERROR] [client-GHI] Error: Request failed with status code 404
+2025-10-28T18:57:28.517Z [INFO] [queue] Retry: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:28.575Z [INFO] [client-DEF] Rate limit: rate_limit=4978
+2025-10-28T18:57:28.576Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.576Z [INFO] [client-DEF] Reset time: reset_time=2025-10-28T19:47:39.000Z
+2025-10-28T18:57:28.576Z [INFO] [client-DEF] Query: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:28.576Z [ERROR] [client-DEF] Error: Request failed with status code 404
+2025-10-28T18:57:28.577Z [INFO] [queue] Retry: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:28.598Z [INFO] [client-ABC] Rate limit: rate_limit=4977
+2025-10-28T18:57:28.600Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.599Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T19:32:26.000Z
+2025-10-28T18:57:28.599Z [INFO] [client-ABC] Query: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:28.601Z [INFO] [queue] Retry: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:28.600Z [ERROR] [client-ABC] Error: Request failed with status code 404
+2025-10-28T18:57:28.819Z [INFO] [client-GHI] Rate limit: rate_limit=4975
+2025-10-28T18:57:28.820Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.820Z [INFO] [client-GHI] Reset time: reset_time=2025-10-28T19:33:27.000Z
+2025-10-28T18:57:28.821Z [INFO] [queue] Retry: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:28.820Z [INFO] [client-GHI] Query: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:28.820Z [ERROR] [client-GHI] Error: Request failed with status code 404
+2025-10-28T18:57:28.880Z [INFO] [client-ABC] Rate limit: rate_limit=4976
+2025-10-28T18:57:28.883Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.881Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T19:32:26.000Z
+2025-10-28T18:57:28.883Z [INFO] [queue] Retry: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:28.882Z [INFO] [client-ABC] Query: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:28.883Z [ERROR] [client-ABC] Error: Request failed with status code 404
+2025-10-28T18:57:28.889Z [INFO] [client-DEF] Rate limit: rate_limit=4977
+2025-10-28T18:57:28.890Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:28.889Z [INFO] [client-DEF] Reset time: reset_time=2025-10-28T19:47:39.000Z
+2025-10-28T18:57:28.889Z [INFO] [client-DEF] Query: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:28.890Z [INFO] [queue] Retry: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:28.889Z [ERROR] [client-DEF] Error: Request failed with status code 404
+2025-10-28T18:57:29.082Z [INFO] [client-GHI] Rate limit: rate_limit=4974
+2025-10-28T18:57:29.084Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:29.083Z [INFO] [client-GHI] Reset time: reset_time=2025-10-28T19:33:27.000Z
+2025-10-28T18:57:29.083Z [INFO] [client-GHI] Query: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:29.083Z [ERROR] [client-GHI] Error: Request failed with status code 404
+2025-10-28T18:57:29.084Z [INFO] [queue] Retry: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:29.130Z [INFO] [client-ABC] Rate limit: rate_limit=4975
+2025-10-28T18:57:29.131Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:29.130Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T19:32:26.000Z
+2025-10-28T18:57:29.130Z [INFO] [client-ABC] Query: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:29.131Z [ERROR] [client-ABC] Error: Request failed with status code 404
+2025-10-28T18:57:29.131Z [ERROR] [queue] Abort: url=https://api.github.com/repos/c/c
+2025-10-28T18:57:29.155Z [INFO] [client-DEF] Rate limit: rate_limit=4976
+2025-10-28T18:57:29.156Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:29.155Z [INFO] [client-DEF] Reset time: reset_time=2025-10-28T19:47:39.000Z
+2025-10-28T18:57:29.155Z [INFO] [client-DEF] Query: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:29.155Z [ERROR] [client-DEF] Error: Request failed with status code 404
+2025-10-28T18:57:29.156Z [INFO] [queue] Retry: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:29.367Z [INFO] [client-GHI] Rate limit: rate_limit=4973
+2025-10-28T18:57:29.368Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:29.367Z [INFO] [client-GHI] Reset time: reset_time=2025-10-28T19:33:27.000Z
+2025-10-28T18:57:29.367Z [INFO] [client-GHI] Query: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:29.367Z [ERROR] [client-GHI] Error: Request failed with status code 404
+2025-10-28T18:57:29.369Z [ERROR] [queue] Abort: url=https://api.github.com/repos/b/b
+2025-10-28T18:57:29.433Z [INFO] [client-ABC] Rate limit: rate_limit=4974
+2025-10-28T18:57:29.434Z [ERROR] [queue] Error: Request failed with status code 404
+2025-10-28T18:57:29.433Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T19:32:26.000Z
+2025-10-28T18:57:29.434Z [ERROR] [queue] Abort: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:29.434Z [INFO] [client-ABC] Query: url=https://api.github.com/repos/a/a
+2025-10-28T18:57:29.434Z [ERROR] [client-ABC] Error: Request failed with status code 404
+2025-10-28T18:57:37.540Z [INFO] [queue] Stop

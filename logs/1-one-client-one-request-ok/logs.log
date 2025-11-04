@@ -1,0 +1,5 @@
+2025-10-28T17:06:00.494Z [INFO] [queue] Start
+2025-10-28T17:06:02.186Z [INFO] [client-ABC] Rate limit: rate_limit=29
+2025-10-28T17:06:02.230Z [INFO] [queue] Stop
+2025-10-28T17:06:02.187Z [INFO] [client-ABC] Reset time: reset_time=2025-10-28T17:07:01.000Z
+2025-10-28T17:06:02.188Z [INFO] [client-ABC] Query: url=https://api.github.com/search/repositories?q=stars:>=100000

@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# IDE
+.idea
+.vscode
+
+# Environment variables
+.env
