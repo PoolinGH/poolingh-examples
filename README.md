@@ -16,7 +16,19 @@ This repository presents basic and advanced examples of how to use this library.
 
 ## 📝 How to cite?
 
-TODO
+```latex
+@software{poolingh,
+  author    = {André, Maxime and
+               Serbout, Souhaila and
+               Raglianti, Marco},
+  title     = {PoolinGH},
+  month     = oct,
+  year      = 2025,
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.17574293},
+  url       = {https://doi.org/10.5281/zenodo.17574293}
+}
+```
 
 ## </> Examples
 
