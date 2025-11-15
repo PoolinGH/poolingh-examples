@@ -12,7 +12,7 @@ dotenv.config();
 // CLIENTS
 
 let client1 = new GitHubApiClient(
-  process.env.GH_TOKEN_1,
+  process.env.GH_TOKEN_5,
   1, // At least 1 request remaining before the pause.
   2000, // At least 200ms before resuming.
   './logs/11-one-client-plenty-requests',
