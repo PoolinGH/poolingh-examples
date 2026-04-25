@@ -17,10 +17,22 @@ This repository presents basic and advanced examples of how to use this library.
 ## 📝 How to cite?
 
 ```latex
+
+%%% Cite the paper
+
+@inproceedings{andre2026poolingh,
+  title         = {PoolinGH: Fast, Efficient, and Robust GitHub Repository Mining},
+  author        = {Andr{\'e}, Maxime and Raglianti, Marco and Serbout, Souhaila and Cleve, Anthony and Lanza, Michele},
+  booktitle     = {Proceedings of the 23rd International Mining Software Repositories Conference (MSR 2026): Data and Tool Showcase Track},
+  year          = {2026},
+  organization  = {ACM Press},
+  doi           = {https://doi.org/10.1145/3793302.3793321}
+}
+
+%%% Cite the software
+
 @software{poolingh,
-  author    = {André, Maxime and
-               Serbout, Souhaila and
-               Raglianti, Marco},
+  author    = {Andr{\'e}, Maxime and Serbout, Souhaila and Raglianti, Marco},
   title     = {PoolinGH},
   month     = oct,
   year      = 2025,
